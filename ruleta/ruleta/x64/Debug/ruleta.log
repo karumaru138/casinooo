@@ -1,0 +1,3 @@
+﻿  ruleta.cpp
+C:\Users\Usuario\source\repos\ruleta\ruleta\ruleta.cpp(28,15): warning C4244: 'argumento': conversión de 'time_t' a 'unsigned int'; posible pérdida de datos
+  ruleta.vcxproj -> C:\Users\Usuario\source\repos\ruleta\x64\Debug\ruleta.exe
